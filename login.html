@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log In or Sign Up | Fixly</title>
+<meta name="description" content="Log in or sign up form for the Fixly home services booking demo project.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast" class="toast"></div>
+
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="services.html" class="btn btn-primary">Book a Service</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="auth-section">
+  <div class="container">
+    <div class="auth-card" data-animate>
+      <div class="auth-card-head">
+        <h2>Account</h2>
+        <p>Demo login/signup form — no real account is created</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">Log In</button>
+        <button class="auth-tab" data-tab="signup">Sign Up</button>
+      </div>
+
+      <form class="auth-form" id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email address</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-meta">
+          <label class="checkbox"><input type="checkbox"> Remember me</label>
+          <a href="#">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Log In</button>
+      </form>
+
+      <form class="auth-form" id="signupForm" novalidate hidden>
+        <div class="form-group">
+          <label for="signupName">Full name</label>
+          <input type="text" id="signupName" placeholder="Your name" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupPhone">Phone number</label>
+          <input type="tel" id="signupPhone" placeholder="10-digit mobile number" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email address</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" placeholder="Create a password" required minlength="6">
+          <span class="error-msg"></span>
+        </div>
+        <label class="checkbox"><input type="checkbox" required> I agree to the Terms & Privacy Policy</label>
+        <button type="submit" class="btn btn-primary full-width">Create Account</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-simple">
+    <a href="index.html" class="logo light"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <p>A home services booking UI built with HTML5, CSS3 and vanilla JavaScript as a college project.</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span id="year"></span> Fixly — student project, not a real business.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

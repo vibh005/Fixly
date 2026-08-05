@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Services | Fixly</title>
+<meta name="description" content="Browse and book services for plumbing, electrical, carpentry, cleaning, painting, appliance repair and more.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast" class="toast"></div>
+
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="services.html" class="btn btn-primary">Book a Service</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>All Services</h1>
+    <p>Filter by category or search to find what you need</p>
+    <form class="search-box light" id="servicesSearchForm">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="servicesSearchInput" placeholder="Search services, e.g. fan installation" autocomplete="off">
+      <button type="submit" class="btn btn-primary">Search</button>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-chip active" data-cat="all">All</button>
+    </div>
+
+    <div class="services-layout">
+      <p class="results-count" id="resultsCount"></p>
+      <div class="service-grid wide" id="allServicesGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No services match your search. Try another keyword.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-simple">
+    <a href="index.html" class="logo light"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <p>A home services booking UI built with HTML5, CSS3 and vanilla JavaScript as a college project.</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span id="year"></span> Fixly — student project, not a real business.</p>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

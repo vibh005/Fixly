@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixly | Home Services Booking</title>
+<meta name="description" content="Fixly is a front-end demo of a home services booking platform — find and book plumbers, electricians, carpenters, cleaners and more.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toast" class="toast"></div>
+
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="services.html" class="btn btn-primary">Book a Service</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text" data-animate>
+      <h1>Book home services, <span class="hero-accent">without the hassle.</span></h1>
+      <p>A simple way to find and book plumbers, electricians, carpenters and other home service professionals. Pick a service, choose a slot, and you're done.</p>
+
+      <form class="search-box" id="searchForm">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search for a service, e.g. AC repair" autocomplete="off">
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+
+      <div class="quick-tags">
+        <a href="services.html?cat=plumbing">Plumbing</a>
+        <a href="services.html?cat=electrical">Electrical</a>
+        <a href="services.html?cat=carpentry">Carpentry</a>
+        <a href="services.html?cat=cleaning">Cleaning</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-head" data-animate>
+      <h2>What do you need help with?</h2>
+      <p>Browse by category to find the right service</p>
+    </div>
+    <div class="category-grid" id="categoryGrid" data-animate></div>
+  </div>
+</section>
+
+<section class="section how-it-works">
+  <div class="container">
+    <div class="section-head" data-animate>
+      <h2>How it works</h2>
+      <p>Booking a service takes just a few steps</p>
+    </div>
+    <div class="steps-grid" data-animate>
+      <div class="step">
+        <div class="step-num">1</div>
+        <i class="fa-solid fa-list-check"></i>
+        <h3>Choose a service</h3>
+        <p>Browse categories or search for exactly what you need.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <i class="fa-solid fa-calendar-check"></i>
+        <h3>Pick a slot</h3>
+        <p>Select a date and time that works for your schedule.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <i class="fa-solid fa-user-check"></i>
+        <h3>Confirm details</h3>
+        <p>Fill in your address and contact details for the visit.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Booking confirmed</h3>
+        <p>Get a summary of your booking right away.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="popular">
+  <div class="container">
+    <div class="section-head" data-animate>
+      <h2>Popular services</h2>
+      <p>A few of the most frequently booked services</p>
+    </div>
+    <div class="service-grid" id="popularGrid" data-animate></div>
+    <div class="center-cta"><a href="services.html" class="btn btn-outline">View all services <i class="fa-solid fa-arrow-right"></i></a></div>
+  </div>
+</section>
+
+<section class="section why-us">
+  <div class="container">
+    <div class="section-head" data-animate>
+      <h2>Why this design</h2>
+      <p>A few principles this project follows</p>
+    </div>
+    <ul class="why-list" data-animate>
+      <li><i class="fa-solid fa-circle-check"></i><div><strong>Clear categories</strong><span>Services are grouped so it's easy to find what you're looking for</span></div></li>
+      <li><i class="fa-solid fa-circle-check"></i><div><strong>Transparent pricing</strong><span>Starting prices are shown upfront on every service card</span></div></li>
+      <li><i class="fa-solid fa-circle-check"></i><div><strong>Simple booking flow</strong><span>A short form with validation — no unnecessary steps</span></div></li>
+      <li><i class="fa-solid fa-circle-check"></i><div><strong>Responsive layout</strong><span>Works on mobile, tablet and desktop screens</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-band" data-animate>
+  <div class="container cta-band-inner">
+    <div>
+      <h2>Ready to try it out?</h2>
+      <p>Browse the full list of services and make a test booking.</p>
+    </div>
+    <a href="services.html" class="btn btn-light">Book a Service <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-simple">
+    <a href="index.html" class="logo light"><i class="fa-solid fa-house-chimney-window"></i> Fix<span>ly</span></a>
+    <p>A home services booking UI built with HTML5, CSS3 and vanilla JavaScript as a college project.</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-bottom container">
+    <p>&copy; <span id="year"></span> Fixly — student project, not a real business.</p>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
