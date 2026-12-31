@@ -1,4 +1,4 @@
-# Fixly — Home Services Booking UI (College Project)
+# Fixly — Home Services Booking
 
 A multi-page home services booking interface built with **plain HTML5, CSS3 and vanilla JavaScript** — no frameworks, no build tools. Built as an academic front-end project to demonstrate DOM manipulation, form validation, responsive layout and client-side state.
 
